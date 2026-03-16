@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CatTech T.R | Tecnologia Circular</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif
+        }
+
+        body {
+            background: #f5f7f6;
+            color: #1f2933;
+            line-height: 1.6
+        }
+
+        header {
+            background: #0f766e;
+            color: white;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        header h1 {
+            font-size: 24px
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #0f766e, #22c55e);
+            color: white;
+            padding: 100px 10%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px
+        }
+
+        .hero h2 {
+            font-size: 48px
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px
+        }
+
+        .hero button {
+            width: 200px;
+            padding: 15px;
+            border: none;
+            background: white;
+            color: #0f766e;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer
+        }
+
+        section {
+            padding: 80px 10%
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #0f766e;
+            -webkit-text-stroke: #f5f7f6 1.5px;
+
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform .3s
+        }
+
+        .card:hover {
+            transform: translateY(-5px)
+        }
+
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px
+        }
+
+        .step {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 200px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1)
+        }
+
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            text-align: center
+        }
+
+        .stat {
+            font-size: 40px;
+            font-weight: bold;
+            color: #16a34a
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: #374151
+        }
+
+        footer {
+            background: #0f766e;
+            color: white;
+            text-align: center;
+            padding: 30px
+        }
+
+        .fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all .8s
+        }
+
+        .fade.visible {
+            opacity: 1;
+            transform: translateY(0)
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CatTech T.R</h1>
+        <nav>
+            <a href="#problema">Problema</a>
+            <a href="#solucio">Solució</a>
+            <a href="#funcionament">Funcionament</a>
+            <a href="#impacte">Impacte</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Tecnologia circular per reduir els residus electrònics</h2>
+        <p>CatTech T.R és una plataforma digital que permet reutilitzar, reparar i redistribuir dispositius informàtics
+            per reduir l’impacte ambiental de les TIC.</p>
+        <button onclick="scrollToSection()">Descobreix més</button>
+    </section>
+
+    <section id="problema" class="fade">
+        <h2>El problema actual</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Residus electrònics</h3>
+                <p>Cada any es generen milions de dispositius tecnològics que acaben convertits en RAEE.</p>
+            </div>
+
+            <div class="card">
+                <h3>Vida útil curta</h3>
+                <p>Molts ordinadors i mòbils es substitueixen abans d’hora tot i continuar funcionant.</p>
+            </div>
+
+            <div class="card">
+                <h3>Consum de recursos</h3>
+                <p>La fabricació de nous dispositius requereix grans quantitats d’energia i materials.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="solucio" class="fade">
+        <h2>La solució</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Reutilització</h3>
+                <p>Dispositius que ja no s’utilitzen poden ser reutilitzats per altres usuaris.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reparació</h3>
+                <p>Tècnics informàtics reparen i optimitzen equips per allargar la seva vida útil.</p>
+            </div>
+
+            <div class="card">
+                <h3>Redistribució</h3>
+                <p>Empreses, centres educatius i particulars poden obtenir dispositius reutilitzats.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reciclatge responsable</h3>
+                <p>Els equips que no es poden reparar es reciclen correctament.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="funcionament" class="fade">
+        <h2>Com funciona CatTech T.R</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <h3>1</h3>
+                <p>Usuari o empresa registra un dispositiu a la plataforma</p>
+            </div>
+
+            <div class="step">
+                <h3>2</h3>
+                <p>El sistema analitza l’estat del dispositiu</p>
+            </div>
+
+            <div class="step">
+                <h3>3</h3>
+                <p>Classificació: reutilitzar, reparar o reciclar</p>
+            </div>
+
+            <div class="step">
+                <h3>4</h3>
+                <p>Redistribució del dispositiu a un nou usuari</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="impacte" class="fade">
+        <h2>Impacte del projecte</h2>
+
+        <div class="stats">
+
+            <div>
+                <div class="stat" data-target="500">0</div>
+                <div class="stat-label">Dispositius reutilitzats</div>
+            </div>
+
+            <div>
+                <div class="stat" data-target="1200">0</div>
+                <div class="stat-label">Kg de residus electrònics evitats</div>
+            </div>
+
+            <div>
+                <div class="stat" data-target="75">0</div>
+                <div class="stat-label">Organitzacions participants</div>
+            </div>
+
+            <div>
+                <div class="stat" data-target="60">0</div>
+                <div class="stat-label">Equips reparats amb èxit %</div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>CatTech T.R | Tecnologia sostenible i economia circular</p>
+    </footer>
+
+    <script>
+
+        function scrollToSection() {
+            document.getElementById("problema").scrollIntoView({ behavior: "smooth" })
+        }
+
+        const faders = document.querySelectorAll(".fade")
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible")
+                }
+            })
+        })
+
+        faders.forEach(el => {
+            observer.observe(el)
+        })
+
+        const counters = document.querySelectorAll(".stat")
+
+        counters.forEach(counter => {
+            let update = () => {
+                let target = +counter.getAttribute("data-target")
+                let current = +counter.innerText
+                let increment = target / 100
+
+                if (current < target) {
+                    counter.innerText = Math.ceil(current + increment)
+                    setTimeout(update, 20)
+                } else {
+                    counter.innerText = target
+                }
+            }
+
+            update()
+        })
+
+    </script>
+
+</body>
+
+</html>
